@@ -5,120 +5,66 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Confirmation Page</title>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f9f9f9;
-            margin: 0;
-            padding: 0;
-        }
-        .container {
-            max-width: 600px;
-            margin: 50px auto;
-            padding: 20px;
-            background: #fff;
-            border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-        }
-        h2 {
-            color: #203087;
-            text-align: center;
-        }
-        .data {
-            margin: 20px 0;
-            padding: 10px 0;
-            border-bottom: 1px solid #ccc;
-        }
-        .data p {
-            margin: 8px 0;
-            font-size: 16px;
-        }
-        .btn {
-            display: block;
-            text-align: center;
-            margin: 20px auto;
-            padding: 10px 20px;
-            background: #203087;
-            color: white;
-            border: none;
-            border-radius: 4px;
-            cursor: pointer;
-        }
-        .btn:hover {
-            background: #162960;
-        }
-    </style>
+    <link rel="stylesheet" href="luxury.css">
 </head>
-<body>
-    <div class="container">
-        <h2>Reservation & Payment Confirmation</h2>
-        <div id="confirmationData" class="data"></div>
-        <button class="btn" onclick="goBackHome()">Go Back</button>
-    </div>
+<body class="inner-page" data-clerk-protected="true">
+    <script>document.documentElement.style.visibility='hidden';</script>
+    <header class="site-header">
+        <a href="home.html" class="brand-mark">
+            <span class="brand-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg>
+            </span>
+            <span class="brand-text"><strong>Where<span class="brand-two">2</span>Stay</strong><span>Luxury Stays</span></span>
+        </a>
+        <nav class="site-nav">
+            <a href="home.html">Home</a>
+            <a href="package.html">Luxury hotels</a>
+            <a href="offer.html" class="active">Offer</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="cancellation.html">Cancellation</a>
+        </nav>
+        <div class="header-actions">
+            <button type="button" class="icon-btn fas fa-bars" id="menu-bar" aria-label="Toggle navigation"></button>
+        </div>
+    </header>
 
- 
-    <!-- <script>
-        // Fetch combined data from localStorage
-        document.addEventListener("DOMContentLoaded", function () {
-            const combinedData = JSON.parse(localStorage.getItem("combinedData"));
-    
-            if (combinedData) {
-                const confirmationDiv = document.getElementById("confirmationData");
-    
-                // Create content from the combined data
-                confirmationDiv.innerHTML = `
-                    <p><b>First Name:</b> ${combinedData.firstName} ${combinedData.lastName}</p>
-                    <p><b>Email:</b> ${combinedData.email}</p>
-                    <p><b>Phone:</b> ${combinedData.phone}</p>
-                    <p><b>Check-in Date:</b> ${combinedData.checkIn}</p>
-                    <p><b>Check-out Date:</b> ${combinedData.checkOut}</p>
-                    <p><b>Room Type:</b> ${combinedData.roomType}</p>
-                    <p><b>Total Price:</b> ${combinedData.roomPrice}</p>
-                    <p><b>Payment Method:</b> ${combinedData.paymentMethod}</p>
-                    <p><b>Your Offer Id:</b> 095bsf</p>
-                `;
-            } else {
-                alert("No reservation or payment data found. Redirecting to home page...");
-                window.location.href = "/offer.html"; // Adjust the path to your home page
-            }
-        });
-    
-        function goBackHome() {
-            window.location.href = "/offer.html"; // Adjust the path to your home page
-        }
-    </script> -->
+    <main class="auth-page">
+        <div class="confirmation-container">
+            <h2 style="text-align:center;margin-bottom:1.25rem;">Reservation &amp; Payment Confirmation</h2>
+            <div id="confirmationData" class="data"></div>
+            <button type="button" class="btn" style="width:100%;margin-top:1.25rem;" onclick="goBackHome()">Go Back</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="clerk-auth.js"></script>
     <script>
-        // Fetch combined data from localStorage
         document.addEventListener("DOMContentLoaded", function () {
             const combinedData = JSON.parse(localStorage.getItem("combinedData"));
-    
+            const confirmationDiv = document.getElementById("confirmationData");
+
             if (combinedData) {
-                const confirmationDiv = document.getElementById("confirmationData");
-    
-                // Create content from the combined data
                 confirmationDiv.innerHTML = `
-                    <p><b>First Name:</b> ${combinedData.firstName} ${combinedData.lastName}</p>
-                    <p><b>Email:</b> ${combinedData.email}</p>
-                    <p><b>Phone:</b> ${combinedData.phone}</p>
-                    <p><b>Check-in Date:</b> ${combinedData.checkIn}</p>
-                    <p><b>Check-out Date:</b> ${combinedData.checkOut}</p>
-                    <p><b>Room Type:</b> ${combinedData.roomType}</p>
-                    <p><b>Total Price:</b> ${combinedData.roomPrice}</p>
-                    <p><b>Payment Method:</b> ${combinedData.paymentMethod}</p>
+                    <p><b>First Name:</b> ${combinedData.firstName || ""} ${combinedData.lastName || ""}</p>
+                    <p><b>Email:</b> ${combinedData.email || "-"}</p>
+                    <p><b>Phone:</b> ${combinedData.phone || "-"}</p>
+                    <p><b>Check-in Date:</b> ${combinedData.checkIn || "-"}</p>
+                    <p><b>Check-out Date:</b> ${combinedData.checkOut || "-"}</p>
+                    <p><b>Room Type:</b> ${combinedData.roomType || "-"}</p>
+                    <p><b>Total Price:</b> ${combinedData.roomPrice || "-"}</p>
+                    <p><b>Payment Method:</b> ${combinedData.paymentMethod || "-"}</p>
                     <p><b>Your Offer Id:</b> 095bsf</p>
                     <p><b>Your Reservation Id:</b> 556tytt</p>
                 `;
             } else {
-                alert("No reservation or payment data found. Redirecting to home page...");
-                window.location.href = "/offer.html"; // Adjust the path to your home page
+                confirmationDiv.innerHTML = `<p style="text-align:center;color:var(--text-secondary);">No reservation or payment data found yet. Complete an offer booking to view your receipt here.</p>`;
             }
         });
-    
+
         function goBackHome() {
-            window.location.href = "/offer.html"; // Adjust the path to your home page
+            window.location.href = "offer.html";
         }
     </script>
-    
-    
 </body>
 </html>

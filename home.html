@@ -4,474 +4,487 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HMS by DS students </title>
-
-    <link
-  rel="stylesheet"
-  href="https://unpkg.com/swiper@7/swiper-bundle.min.css"
-/>
-
-    <!-- font awesome cdn link -->
+    <title>Where2Stay — Luxury Five-Star Hospitality</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-
-    <!-- custome css file link -->
-    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="luxury.css">
 </head>
 <body>
 
-    <!-- header section starts -->
-    <header>
+    <!-- Navigation Bar -->
+    <header class="lux-header" id="siteHeader">
+        <a href="#home" class="lux-brand" aria-label="Where2Stay Home">
+            <span class="lux-crest" aria-hidden="true">W</span>
+            <span class="lux-brand-text">
+                <strong>Where<span class="brand-two">2</span>Stay</strong>
+                <span>Luxury Collection</span>
+            </span>
+        </a>
 
-        <div id="menu-bar" class="fas fa-bars"></div>
-
-        <a href="#" class="logo"><span>B</span>ooking<span>.</span>com <span></a>
-        <nav class="navbar">
-             <a href="#home">Home</a>
-             <a href="#services">Services</a>
-             <a href="package.html">Luxury hotels</a>
-             <a href="#gallery">Gallery</a>
-             <a href="offer.html">Offer</a>
-             <a href="#review">Review</a>
-             <a href="contact.html">Contact</a>
-             <a href="#map">Map</a>
-             <a href="cancellation.html">Cancellation</a>
-          
+        <nav class="lux-nav" id="luxNav" aria-label="Primary navigation">
+            <a href="#home" class="active">Home</a>
+            <a href="#rooms">Rooms &amp; Suites</a>
+            <a href="package.html">Luxury hotels</a>
+            <a href="offer.html">Offer</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="#experiences">Experiences</a>
+            <a href="#dining">Dining</a>
+            <a href="#about">About</a>
+            <a href="contact.html">Contact</a>
         </nav>
 
-        <div class="icons">
-            <i class="fas fa-search" id="search-btn"></i>
-            <i class="fas fa-user" id="login-btn" href="login.html"></i>
+        <div class="lux-actions">
+            <button type="button" class="lux-btn-link" id="luxSignInBtn">Sign In</button>
+            <a href="registration.html" class="lux-btn-primary">Book Your Stay</a>
+            <button type="button" class="lux-menu-btn" id="luxMenuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="luxNav">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
         </div>
-
-        <form action="gkp.html" class="search-bar-container">
-            <input type="search" id="search-bar" placeholder="search here...">
-            <label for="search-bar" class="fas fa-search"></label>
-        </form>
     </header>
 
-<!-- header section ends -->
-
-<!-- login form container -->
-
-<div class="login-form-container">
-    <i class="fas fa-times" id="form-close"></i>
-    <form action="">
-        <h1>Thankyou!</h1>
-         <h3>You are already registered here......</h3>
-         <p>Want to create new account? <a href="register.html">register now</a></p>
-    </form>
-</div>
-
-<!-- home section starts -->
-<section class="home" id="home">
-    <div class="content">
-       
-       <b><h3 style="color: whitesmoke;">Find Your Next Stay!</h3></b>
-       <b><p style="color: white;">search deals on hotel and much more</p></b>
-     <br>
-        <a style="color:black;margin:0px 50px 0px 0px;  background-color:white ;border-color:rgb(55, 170, 233);" href="other.html" class="btn ">discover more</a>
-        </div>
-</section>
-
-<div class="app-actions-line filter-line">
-
-<!-- home section ends -->
- <!-- gkp-->
- <section class="gkp" id="gkp">
-    <div class="gkpoffer">
-    <h1> Hotels Of Gorakhpur</h1>
-    <p>Book your stay with exclusive offers available only on our website!</p>
-</div>
- </section>
-
-<section class="hotel-list">
-    <div class="offer-card">
-    <img src="the_radient.jpg" alt="Mountain Escape Lodge">
-    <div class="hotel-card">
-        <h3>The Radiant</h3>
-        <p>Location: Medical collage road, Gkp</p>
-        <p>Price: ₹7000 per night</p>
-        <p>Offer: Complimentary breakfast included</p><br>
-        <a href="gkp.html" class="book-btn">View Rooms</a></div></div>
-
-
-        <div class="offer-card">
-            <img src="radisson-blu.jpeg" alt="Mountain Escape Lodge">
-        <div class="hotel-card">
-            <h3>Radisson Blu</h3>
-            <p>Location: Airport Road Mohaddipur, Gkp</p>
-            <p>Price: ₹7,500 per night</p>
-            <p>Offer: Free dinner for stays over 3 nights </p><br>
-            <a href="gkp.html" class="book-btn">View Rooms</a></div></div>
-
-
-            <div class="offer-card">
-                <img src="nirvana-sarovar-portico.jpg" alt="Mountain Escape Lodge">
-            <div class="hotel-card">
-                <h3>Nirvana Sarovar Portico</h3>
-                <p>Location: AD Mall, Vijay Chowk, Gkp</p>
-                <p>Price: ₹6000 per night</p>
-                <p>Offer: Early check-in at no additional cost</p><br>
-                <a href="gkp.html" class="book-btn">View Rooms</a></div></div>
-
-
-                <div class="offer-card">
-                    <img src="ramada-by.jpg" alt="Mountain Escape Lodge">
-    <div class="hotel-card">
-        <h3>Ramada by Wyndham</h3>
-        <p>Location: gorakhnath temple road, Gkp</p>
-        <p>Price: ₹4,675 per night</p>
-        <p>Offer: Free dinner for stays over 3 nights</p><br>
-        <a href="gkp.html" class="book-btn">View Rooms</a></div>
-    </div>
-
-    <div class="offer-card">
-        <img src="hotel_gorakhpur.jpg" alt="Mountain Escape Lodge">
-    <div class="hotel-card">
-        <h3>Hotel Gorakhpur Grand</h3>
-        <p>Location: Civil Lines</p>
-        <p>Price: ₹4500 per night</p>
-        <p>Offer: Complimentary breakfast included</p><br>
-        <a href="gkp.html" class="book-btn">View Rooms</a></div>
-    </div>
-
-
-    <div class="offer-card">
-        <img src="hotel-uma.jpg" alt="Mountain Escape Lodge">
-    <div class="hotel-card">
-        <h3>Hotel Uma Palace</h3>
-        <p>Location: Fertilizer Road, Bargadwa, Gkp</p>
-        <p>Price: ₹2800 per night</p>
-        <p>Offer: Free dinner for stays over 3 nights</p><br>
-        <a href="gkp.html" class="book-btn">View Rooms</a></div>
-    </div>
-
-    <div class="offer-card">
-        <img src="Hotel-sunshine.jpg" alt="Mountain Escape Lodge">
-    <div class="hotel-card">
-        <h3>Hotel Sunshine</h3>
-        <p>Location: University Road</p>
-        <p>Price: ₹3200 per night</p>
-        <p>Offer: Early check-in at no additional cost</p><br>
-        <a href="gkp.html" class="book-btn">View Rooms</a></div>
-    </div>
-
-    <div class="offer-card">
-        <img src="grand-castle-Hotels.jpg" alt="Mountain Escape Lodge">
-    <div class="hotel-card">
-        <h3>Hotel Grand Castle</h3>
-        <p>Location: Medical Road</p>
-        <p>Price: ₹5000 per night</p>
-        <p>Offer: 10% cashback on online payments</p><br>
-        <a href="gkp.html" class="book-btn">View Rooms</a></div>
-    </div>
-</section>
-
-
-<!-- services section starts -->
-
-<section class="services" id="services">
-    <h1 class="heading">
-        <span>s</span>
-        <span>e</span>
-        <span>r</span>
-        <span>v</span>
-        <span>i</span>
-        <span>c</span>
-        <span>e</span>
-        <span>s</span>
-    </h1>
-
-    <div class="box-container">
-        <div class="box">
-            <i class="fas fa-hotel"></i>
-                <h3>High-end amenities</h3>
-                <p>Luxury hotels are known for their high-end amenities, which are designed to make guests feel pampered and indulged. This includes everything from luxurious 
-                    linens and bedding to spa-quality toiletries and designer bathrobes. Some hotels
-                     even offer amenities like private balconies, fireplaces, and in-room hot tubs, providing guests with a truly unforgettable experience.<br></p>
-        </div>
-        <div class="box">
-            <i class="fas fa-utensils"></i>
-                <h3>Fine dining</h3>
-                <p>LLuxury hotels are also known for their exceptional dining experiences. Many have Michelin-starred restaurants that offer innovative cuisine 
-                    and world-class service. These restaurants often have award-winning chefs who use only the finest ingredients to create dishes that are both
-                     visually stunning and delicious.<br></p>
-        </div>
-        <div class="box">
-            <i class="fas fa-hotel"></i>
-                <h3>unique experiences</h3>
-                <p>Luxury hotels also offer guests unique experiences that are designed to immerse them in the local culture and provide them with 
-                    unforgettable memories. This may include guided tours of the city's most famous landmarks, access to exclusive events and festivals, 
-                    and cultural experiences such as cooking classes or wine tastings.<br> </p>
-        </div>
-        
-
-    </div>
-</section>
-
-
-<!-- services section ends -->
-
-<!-- gallery section starts -->
-
-<section class="gallery" id="gallery">
-    <h1 class="heading">
-        <span>g</span>
-        <span>a</span>
-        <span>l</span>
-        <span>l</span>
-        <span>e</span>
-        <span>r</span>
-        <span>y</span>
-    </h1>
-
-
-<div class="box-container">
-    <div class="box">
-        <img decoding="async" src="1.jpeg" alt="">
-        <div class="content">
-            <h3>ROOM TYPE </h3>
-            <p>luxurious experience</p>
-            <a href="basic.jpg" class="btn">see more</a>
-        </div>
-    </div>
-    <div class="box">
-        <img decoding="async" src="2.jpeg" alt="">
-        <div class="content">
-            <h3>ROOM TYPE </h3>
-            <p>luxurious experience</p>
-            <a href="basic.jpg" class="btn">see more</a>
-        </div>
-    </div>
-    <div class="box">
-            <img decoding="async" src="3.jpeg" alt="">
-            <div class="content">
-                <h3>ROOM TYPE </h3>
-                <p>luxurious experience</p>
-                <a href="basic.jpg" class="btn">see more</a>
-        </div>
-    </div>
-    <div class="box">
-        <img decoding="async" src="4.jpeg" alt="">
-        <div class="content">
-            <h3>ROOM TYPE </h3>
-            <p>luxurious experience</p>
-            <a href="basic.jpg" class="btn">see more</a>
-        </div>
-    </div>
-    <div class="box">
-        <img decoding="async" src="5.jpeg" alt="">
-        <div class="content">
-            <h3>ROOM TYPE </h3>
-            <p>luxurious experience</p>
-            <a href="basic.jpg" class="btn">see more</a>
-        </div>
-    </div>
-    <div class="box">
-        <img decoding="async" src="5.jpg" alt="">
-        <div class="content">
-            <h3>ROOM TYPE </h3>
-            <p>luxurious experience</p>
-            <a href="basic.jpg" class="btn">see more</a>
-        </div>
-    </div>
-    <div class="box">
-        <img decoding="async" src="7.jpg" alt="">
-        <div class="content">
-            <h3>ROOM TYPE </h3>
-            <p>luxurious experience</p>
-            <a href="basic.jpg" class="btn">see more</a>
-        </div>
-    </div>
-    <div class="box">
-        <img decoding="async" src="8.jpeg" alt="">
-        <div class="content">
-            <h3>ROOM TYPE </h3>
-            <p>luxurious experience</p>
-            <a href="basic.jpg" class="btn">see more</a>
-        </div>
-    </div>
-    
-    </div>
-</div>
-</section>
-
-<!-- gallery section ends -->
-
-<!-- review section start -->
-
-<section class="review" id="review">
-    <h1 class="heading">
-        <span>r</span>
-        <span>e</span>
-        <span>v</span>
-        <span>i</span>
-        <span>e</span>
-        <span>w</span>
-    </h1>
-    <div class="swiper mySwiper review-slider">
-        <div class="swiper-wrapper wrapper">
-            <div class="swiper-slide">
-                <div class="box">
-                    <img decoding="async" src="girl.png" alt="">
-                    <h3>Aastha tiwari</h3>
-                    <p>I  love this website </p>
-                        <div class="stars">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="far fa-star"></i>
-                        </div>
+    <main>
+        <!-- Cinematic Hero Section -->
+        <section class="lux-hero" id="home" aria-label="Hero showcase">
+            <div class="lux-hero-bg" aria-hidden="true">
+                <div class="hero-reel" id="heroReel">
+                    <div class="reel-slide active"><img src="images/oberoi-udaivilas.jpg" alt="The Oberoi Udaivilas courtyard at dusk"></div>
+                    <div class="reel-slide"><img src="images/rambagh.jpg" alt="Rambagh Palace luxury estate in Jaipur"></div>
+                    <div class="reel-slide"><img src="images/09.jpg" alt="Luxury hotel suite interior"></div>
+                    <div class="reel-slide"><img src="images/anada.jpg" alt="Serene luxury resort retreat"></div>
                 </div>
-                <div class="swiper mySwiper review-slider">
-                    <div class="swiper-wrapper wrapper">
-                <div class="swiper-slide">
-                    <div class="box">
-                        <img decoding="async" src="boy.jpg" alt="">
-                        <h3>krishnan iyer</h3>
-                        <p>This website is really very useful and payments are secure and easy.</p>
-                            <div class="stars">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="far fa-star"></i>
-                            </div>
+            </div>
+            <div class="lux-hero-scrim" aria-hidden="true"></div>
+
+            <div class="lux-hero-inner">
+                <p class="lux-hero-eyebrow">International Five-Star Hospitality</p>
+                <h1 class="lux-hero-title">
+                    A World of Comfort.<br>
+                    <em>An Experience Beyond.</em>
+                </h1>
+                <p class="lux-hero-sub">
+                    Timeless architecture, quiet luxury, and bespoke service crafted across India’s most distinguished hotels and sanctuaries.
+                </p>
+
+                <div class="lux-hero-ctas">
+                    <a href="#rooms" class="btn-editorial">Explore Rooms</a>
+                    <a href="#about" class="btn-hero-outline">Discover Our Story</a>
+                </div>
+
+                <!-- Functional Booking Search Bar -->
+                <form class="booking-bar" id="heroBookingForm" aria-label="Search room availability">
+                    <div class="booking-field">
+                        <label for="hbCheckIn">Check-in</label>
+                        <input type="date" id="hbCheckIn" name="checkIn" required>
                     </div>
+                    <div class="booking-field">
+                        <label for="hbCheckOut">Check-out</label>
+                        <input type="date" id="hbCheckOut" name="checkOut" required>
+                    </div>
+                    <div class="booking-field">
+                        <label for="hbGuests">Guests</label>
+                        <select id="hbGuests" name="guests">
+                            <option value="1">1 Guest</option>
+                            <option value="2" selected>2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5+ Guests</option>
+                        </select>
+                    </div>
+                    <div class="booking-field">
+                        <label for="hbRoom">Room Selection</label>
+                        <select id="hbRoom" name="room">
+                            <option value="Deluxe">Deluxe Room</option>
+                            <option value="Executive">Executive Suite</option>
+                            <option value="Presidential">Presidential Suite</option>
+                            <option value="Luxury Villa">Luxury Villa</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="booking-submit">Search Availability</button>
+                </form>
+            </div>
+        </section>
 
-            <div class="swiper mySwiper review-slider">
-                <div class="swiper-wrapper wrapper">
-            <div class="swiper-slide">
-                <div class="box">
-                    <img decoding="async" src="girl.png">
-                    <h3>swati mishra</h3>
-                    <p>I really love this webiste personaly, i give it~</p>
-                        <div class="stars">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="far fa-star"></i>
+        <!-- Introduction Section -->
+        <section class="lux-section reveal" id="about">
+            <div class="intro-grid">
+                <div>
+                    <span class="lux-eyebrow">Our Heritage</span>
+                    <h2 class="lux-heading">Where Every Stay Becomes a Story.</h2>
+                    <p class="lux-lead">
+                        From tranquil suites in Gorakhpur to grand heritage palaces across Rajasthan, every stay is thoughtfully composed around warmth, unhurried pace, and enduring comfort.
+                    </p>
+                    <p class="lux-lead">
+                        Discover refined dining, restorative wellness, and attentive concierge care designed to turn every arrival into a lasting memory.
+                    </p>
+                    <div style="margin-top:2rem;">
+                        <a href="package.html" class="text-link">Explore More <span aria-hidden="true">&rarr;</span></a>
+                    </div>
+                </div>
+                <div class="intro-media">
+                    <img src="images/rambagh.jpg" alt="Heritage luxury hotel architecture" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Rooms & Suites -->
+        <div class="lux-section-band">
+            <section class="lux-section reveal" id="rooms">
+                <div class="lux-section-head">
+                    <div>
+                        <span class="lux-eyebrow">Accommodations</span>
+                        <h2 class="lux-heading">Rooms &amp; Suites</h2>
+                    </div>
+                    <a href="room.html" class="text-link">View All Rooms <span aria-hidden="true">&rarr;</span></a>
+                </div>
+
+                <div class="suites-grid">
+                    <article class="suite-card">
+                        <div class="suite-media">
+                            <img src="images/08.jpg" alt="Deluxe Room" loading="lazy">
+                            <span class="suite-price-tag">₹34,000 / night</span>
                         </div>
-                </div>
-           
-            <div class="swiper mySwiper review-slider">
-                <div class="swiper-wrapper wrapper">
-            <div class="swiper-slide">
-                <div class="box">
-                    <img decoding="async" src="boy.jpg" alt="">
-                    <h3>Rishab singh</h3>
-                    <p>Very good experience</p>
-                        <div class="stars">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="far fa-star"></i>
+                        <div class="suite-body">
+                            <p class="suite-meta">Up to 2 Guests &middot; City View</p>
+                            <h3>Deluxe Room</h3>
+                            <p>An upgraded sanctuary offering generous space, bespoke linens, and serene panoramic views.</p>
+                            <ul class="suite-amenities">
+                                <li>King Bed</li>
+                                <li>Free Wi-Fi</li>
+                                <li>Rain Shower</li>
+                                <li>Breakfast</li>
+                            </ul>
+                            <div class="suite-actions">
+                                <button type="button" class="btn-editorial-outline"
+                                    data-room-detail
+                                    data-name="Deluxe Room"
+                                    data-price="₹34,000 / night"
+                                    data-capacity="Up to 2 Guests"
+                                    data-img="images/08.jpg"
+                                    data-desc="An upgraded sanctuary offering generous space, bespoke linens, rain shower, complimentary breakfast, and serene panoramic views.">
+                                    View Details
+                                </button>
+                                <a href="registration.html" class="btn-editorial">Book Now</a>
+                            </div>
                         </div>
+                    </article>
+
+                    <article class="suite-card">
+                        <div class="suite-media">
+                            <img src="images/07.webp" alt="Executive Suite" loading="lazy">
+                            <span class="suite-price-tag">₹54,000 / night</span>
+                        </div>
+                        <div class="suite-body">
+                            <p class="suite-meta">Up to 3 Guests &middot; Lounge Access</p>
+                            <h3>Executive Suite</h3>
+                            <p>Designed for refined business and leisure stays with a private study, lounge privileges, and evening turndown.</p>
+                            <ul class="suite-amenities">
+                                <li>Private Study</li>
+                                <li>Executive Lounge</li>
+                                <li>24/7 Butler</li>
+                                <li>Wi-Fi</li>
+                            </ul>
+                            <div class="suite-actions">
+                                <button type="button" class="btn-editorial-outline"
+                                    data-room-detail
+                                    data-name="Executive Suite"
+                                    data-price="₹54,000 / night"
+                                    data-capacity="Up to 3 Guests"
+                                    data-img="images/07.webp"
+                                    data-desc="Designed for refined business and leisure stays with a private study, lounge privileges, 24/7 butler service, and evening turndown.">
+                                    View Details
+                                </button>
+                                <a href="registration.html" class="btn-editorial">Book Now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="suite-card">
+                        <div class="suite-media">
+                            <img src="images/06.jpg" alt="Presidential Suite" loading="lazy">
+                            <span class="suite-price-tag">₹70,000 / night</span>
+                        </div>
+                        <div class="suite-body">
+                            <p class="suite-meta">Up to 4 Guests &middot; Private Terrace</p>
+                            <h3>Presidential Suite</h3>
+                            <p>Expansive multi-room elegance featuring a grand parlor, dining room, and dedicated concierge service.</p>
+                            <ul class="suite-amenities">
+                                <li>Grand Parlor</li>
+                                <li>Private Dining</li>
+                                <li>Terrace</li>
+                                <li>Chauffeur</li>
+                            </ul>
+                            <div class="suite-actions">
+                                <button type="button" class="btn-editorial-outline"
+                                    data-room-detail
+                                    data-name="Presidential Suite"
+                                    data-price="₹70,000 / night"
+                                    data-capacity="Up to 4 Guests"
+                                    data-img="images/06.jpg"
+                                    data-desc="Expansive multi-room elegance featuring a grand parlor, private dining room, terrace, chauffeur transfers, and dedicated concierge.">
+                                    View Details
+                                </button>
+                                <a href="registration.html" class="btn-editorial">Book Now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="suite-card">
+                        <div class="suite-media">
+                            <img src="images/09.jpg" alt="Luxury Villa" loading="lazy">
+                            <span class="suite-price-tag">₹85,000 / night (Demo)</span>
+                        </div>
+                        <div class="suite-body">
+                            <p class="suite-meta">Up to 6 Guests &middot; Private Pool</p>
+                            <h3>Luxury Villa</h3>
+                            <p>A secluded estate residence surrounded by manicured gardens, private plunge pool, and serene courtyard living.</p>
+                            <ul class="suite-amenities">
+                                <li>Private Pool</li>
+                                <li>Garden Courtyard</li>
+                                <li>Personal Chef</li>
+                                <li>Spa Access</li>
+                            </ul>
+                            <div class="suite-actions">
+                                <button type="button" class="btn-editorial-outline"
+                                    data-room-detail
+                                    data-name="Luxury Villa"
+                                    data-price="₹85,000 / night (Demo)"
+                                    data-capacity="Up to 6 Guests"
+                                    data-img="images/09.jpg"
+                                    data-desc="A secluded estate residence surrounded by manicured gardens, private plunge pool, personal chef option, and full spa access.">
+                                    View Details
+                                </button>
+                                <a href="registration.html" class="btn-editorial">Book Now</a>
+                            </div>
+                        </div>
+                    </article>
                 </div>
-            
-           
+            </section>
+        </div>
+
+        <!-- Asymmetrical Experiences Section -->
+        <section class="lux-section reveal" id="experiences">
+            <div class="lux-section-head">
+                <div>
+                    <span class="lux-eyebrow">Curated Living</span>
+                    <h2 class="lux-heading">Signature Experiences</h2>
                 </div>
+                <a href="offer.html" class="text-link">Seasonal Offers <span aria-hidden="true">&rarr;</span></a>
+            </div>
+
+            <div class="exp-grid">
+                <a href="offer.html" class="exp-item exp-1" id="dining">
+                    <img src="images/hotel_gorakhpur.jpg" alt="Fine Dining experience" loading="lazy">
+                    <div class="exp-caption">
+                        <span>01 &middot; Culinary</span>
+                        <h3>Fine Dining</h3>
+                    </div>
+                </a>
+                <a href="package.html" class="exp-item exp-2">
+                    <img src="images/anada.jpg" alt="Spa and Wellness sanctuary" loading="lazy">
+                    <div class="exp-caption">
+                        <span>02 &middot; Restoration</span>
+                        <h3>Spa &amp; Wellness</h3>
+                    </div>
+                </a>
+                <a href="other.html" class="exp-item exp-3">
+                    <img src="images/the_radient.jpg" alt="Swimming Pool retreat" loading="lazy">
+                    <div class="exp-caption">
+                        <span>03 &middot; Leisure</span>
+                        <h3>Swimming Pool</h3>
+                    </div>
+                </a>
+                <a href="gallery.html" class="exp-item exp-4">
+                    <img src="images/radisson-blu.jpeg" alt="Rooftop Lounge at twilight" loading="lazy">
+                    <div class="exp-caption">
+                        <span>04 &middot; Evenings</span>
+                        <h3>Rooftop Lounge</h3>
+                    </div>
+                </a>
+                <a href="contact.html" class="exp-item exp-5">
+                    <img src="images/grand-castle-Hotels.jpg" alt="Private Events and celebrations" loading="lazy">
+                    <div class="exp-caption">
+                        <span>05 &middot; Gatherings</span>
+                        <h3>Private Events</h3>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Hotel Highlights (Animated Counters — Clearly Labelled Demo Values) -->
+        <section class="stats-band reveal" aria-label="Hotel highlights">
+            <div class="stats-grid">
+                <div>
+                    <div class="stat-value" data-counter="120" data-suffix="+">0</div>
+                    <div class="stat-label">Number of Rooms</div>
+                </div>
+                <div>
+                    <div class="stat-value" data-counter="18500" data-suffix="+">0</div>
+                    <div class="stat-label">Happy Guests</div>
+                </div>
+                <div>
+                    <div class="stat-value" data-counter="25" data-suffix="+">0</div>
+                    <div class="stat-label">Years of Hospitality</div>
+                </div>
+                <div>
+                    <div class="stat-value" data-counter="98" data-suffix="%">0</div>
+                    <div class="stat-label">Customer Satisfaction</div>
+                </div>
+            </div>
+            <p class="stats-note">* Illustrative demo showcase figures for this Hotel Management System project.</p>
+        </section>
+
+        <!-- Testimonials Slider -->
+        <section class="lux-section reveal" id="reviews">
+            <div class="testimonial-wrap">
+                <span class="lux-eyebrow">Guest Voices</span>
+                <h2 class="lux-heading" style="margin-bottom:2rem;">Reflections From Our Guests</h2>
+
+                <div class="testimonial-track" aria-live="polite">
+                    <article class="testimonial-slide active">
+                        <div class="testimonial-stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                        <p class="testimonial-quote">“I love this website — calm, effortless to navigate, and every stay looks unforgettable.”</p>
+                        <div class="testimonial-author">
+                            <img src="images/girl.png" alt="Aastha tiwari" loading="lazy">
+                            <div><strong>Aastha tiwari</strong><span>Verified Guest (Project Data)</span></div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-slide">
+                        <div class="testimonial-stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                        <p class="testimonial-quote">“This website is really very useful and payments are secure and easy.”</p>
+                        <div class="testimonial-author">
+                            <img src="images/boy.jpg" alt="krishnan iyer" loading="lazy">
+                            <div><strong>krishnan iyer</strong><span>Verified Guest (Project Data)</span></div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-slide">
+                        <div class="testimonial-stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                        <p class="testimonial-quote">“I really love this website personally, I give it four stars for its warmth and clarity.”</p>
+                        <div class="testimonial-author">
+                            <img src="images/girl.png" alt="swati mishra" loading="lazy">
+                            <div><strong>swati mishra</strong><span>Verified Guest (Project Data)</span></div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-slide">
+                        <div class="testimonial-stars" aria-label="4 out of 5 stars">★★★★☆</div>
+                        <p class="testimonial-quote">“Very good experience from selecting the suite to confirming our reservation.”</p>
+                        <div class="testimonial-author">
+                            <img src="images/boy.jpg" alt="Rishab singh" loading="lazy">
+                            <div><strong>Rishab singh</strong><span>Verified Guest (Project Data)</span></div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="testimonial-controls">
+                    <button type="button" class="testimonial-btn" id="tPrev" aria-label="Previous review">&larr;</button>
+                    <button type="button" class="testimonial-btn" id="tNext" aria-label="Next review">&rarr;</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rich Room & Hotel Detail Modal -->
+    <div class="modal" id="roomDetailModal" role="dialog" aria-modal="true" aria-labelledby="rdTitle">
+        <div class="modal-content rd-modal-content">
+            <button type="button" class="close" id="roomDetailClose" aria-label="Close modal">&times;</button>
+
+            <div class="rd-gallery">
+                <div class="rd-main-wrap">
+                    <img id="rdImg" src="images/08.jpg" alt="Selected room preview">
+                    <button type="button" class="rd-nav-btn rd-prev" id="rdPrev" aria-label="Previous photo">&larr;</button>
+                    <button type="button" class="rd-nav-btn rd-next" id="rdNext" aria-label="Next photo">&rarr;</button>
+                    <span class="rd-counter" id="rdCounter">1 / 4</span>
+                </div>
+                <div class="rd-thumbs" id="rdThumbs" aria-label="Room photo thumbnails"></div>
+            </div>
+
+            <div class="rd-body">
+                <div class="rd-header">
+                    <h3 id="rdTitle">Deluxe Room</h3>
+                    <p id="rdPrice" class="price">₹34,000 / night</p>
+                </div>
+
+                <p id="rdDesc" class="rd-desc"></p>
+
+                <div class="rd-specs" id="rdSpecs"></div>
+
+                <h4 class="rd-section-title">What This Room Provides</h4>
+                <ul class="rd-amenities" id="rdAmenities"></ul>
+
+                <h4 class="rd-section-title">About the Hotel</h4>
+                <div class="rd-hotel-box">
+                    <p id="rdHotelAbout"></p>
+                    <div class="rd-hotel-highlights" id="rdHotelHighlights"></div>
+                </div>
+
+                <div class="rd-footer">
+                    <span class="rd-policy" id="rdPolicy"></span>
+                    <a href="registration.html" class="btn-editorial" id="rdBookBtn">Proceed to Booking</a>
+                </div>
+            </div>
         </div>
     </div>
-</section>
 
+    <!-- Dark Forest Green Footer -->
+    <footer class="lux-footer">
+        <div class="lux-footer-grid">
+            <div>
+                <a href="#home" class="lux-brand" style="color:var(--cream);margin-bottom:1.1rem;">
+                    <span class="lux-crest" aria-hidden="true">W</span>
+                    <span class="lux-brand-text">
+                        <strong>Where<span class="brand-two">2</span>Stay</strong>
+                        <span>Luxury Collection</span>
+                    </span>
+                </a>
+                <p>Providing a refined, simple, and secure way to reserve rooms across India’s finest luxury hotels and heritage estates.</p>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/share/3iAyHGZ2PtcNDqG4/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/elevate_your_stay__?igsh=MWh1cWFlZXEwcjRneA==" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
 
-<!-- review section ends -->
- <!-- Google Map Section -->
- <section class="google-map" id="google-map">
-    <h1 class="heading">
-        <span>m</span>
-        <span>a</span>
-        <span>p</span>
-    </h1>
-    <div id="map">
-        <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.716268795722!2d-122.2711136846807!3d37.80436497975132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808f7e4fd953d0b1%3A0x56a3e07e9b84d7c6!2sUnion%20Square!5e0!3m2!1sen!2sus!4v1642641412790!5m2!1sen!2sus"
-            height="400px" width="100%" margin-top="10px" allowfullscreen="" loading="lazy"></iframe>
+            <div>
+                <h3>Explore</h3>
+                <a href="#home">Home</a>
+                <a href="#rooms">Rooms &amp; Suites</a>
+                <a href="#experiences">Experiences</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="offer.html">Seasonal Offers</a>
+            </div>
 
-    </div>
-    <script>
-        // Function to initialize the Google Map
- function initMap() {
-    // Create a map object and specify the DOM element for display.
-    const map = new google.maps.Map(document.getElementById("map"), {
-        center: { lat: 20.5937, lng: 78.9629 }, // Center of India
-        zoom: 5, // Initial zoom level
-        mapTypeId: "roadmap", // Default map type
-    });
+            <div>
+                <h3>Contact</h3>
+                <p>Gorakhpur, Uttar Pradesh, India</p>
+                <a href="mailto:info@hotelmanagement.com">info@hotelmanagement.com</a>
+                <a href="contact.html">Concierge Desk</a>
+                <a href="cancellation.html">Cancellation Policy</a>
+                <a href="package.html">Luxury Hotels</a>
+            </div>
 
-    // Array of hotel locations (Latitude, Longitude)
-    const hotels = [
-        { name: "The Radiant", lat: 26.7554, lng: 83.3782, description: "Medical College Road, Gorakhpur" },
-        { name: "Radisson Blu", lat: 26.7473, lng: 83.3666, description: "Airport Road, Mohaddipur, Gorakhpur" },
-        { name: "Nirvana Sarovar Portico", lat: 26.7300, lng: 83.3625, description: "AD Mall, Vijay Chowk, Gorakhpur" },
-        { name: "Ramada by Wyndham", lat: 26.7587, lng: 83.3723, description: "Gorakhnath Temple Road, Gorakhpur" },
-        { name: "Hotel Gorakhpur Grand", lat: 26.7465, lng: 83.3756, description: "Civil Lines, Gorakhpur" },
-        { name: "Hotel Uma Palace", lat: 26.7510, lng: 83.3662, description: "Fertilizer Road, Bargadwa, Gorakhpur" },
-        { name: "Hotel Sunshine", lat: 26.7423, lng: 83.3730, description: "University Road, Gorakhpur" },
-        { name: "Hotel Grand Castle", lat: 26.7467, lng: 83.3708, description: "Medical Road, Gorakhpur" }
-    ];
-
-    // Add markers for each hotel
-    hotels.forEach(function(hotel) {
-        const marker = new google.maps.Marker({
-            position: { lat: hotel.lat, lng: hotel.lng },
-            map: map,
-            title: hotel.name,
-        });
-
-        // Add an info window for each marker
-        const infoWindow = new google.maps.InfoWindow({
-            content: `<h3>${hotel.name}</h3><p>${hotel.description}</p>`,
-        });
-
-        marker.addListener("click", function() {
-            infoWindow.open(map, marker);
-        });
-    });
-}
-    </script>
-</section>
-
-
-<!-- footer section -->
-
-<section class="footer">
-    <div class="box-container">
-        <div class="box">
-            <h3>About us</h3>
-            <p>
-We providing you the simple and easy way to book your rooms in india's top and luxurious hotels, including safe and secure payment gateways.<br><br><br> <br>
- <i>“There is only one boss.</i> The Guest. And he can fire everybody in the company from the chairman on down, simply by spending his money somewhere else”.
-
-
-            </p>
+            <div>
+                <h3>Private Journal</h3>
+                <p>Receive seasonal offers, quiet invitations, and new suite openings.</p>
+                <form class="footer-newsletter" id="footerNewsletter">
+                    <label for="fnEmail" class="sr-only">Email address</label>
+                    <input type="email" id="fnEmail" placeholder="Email address" required>
+                    <button type="submit">Join</button>
+                </form>
+                <p id="footerNewsletterStatus" style="margin-top:0.65rem;color:var(--beige);font-size:0.78rem;" aria-live="polite"></p>
+            </div>
         </div>
 
-        <div class="box">
-            <h3>quick links</h3>
-            <a href="#home.html">home</a>
-            <a href="#package">package</a>
-            <a href="#service">service</a>
-            <a href="#gallery">gallery</a>
-            <a href="#review">review</a>
-            <a href="#contact">contact</a>
-            <a href="book.html">book</a>
+        <div class="footer-bottom">
+            <span>Created by DS Students &middot; All Rights Reserved.</span>
+            <span>&copy; 2024 Where<span class="brand-two">2</span>Stay Luxury Collection</span>
         </div>
-        <div class="box">
-            <h3>follow us</h3>
-            <a href="https://www.facebook.com/share/3iAyHGZ2PtcNDqG4/">facebook</a>
-            <a href="https://www.instagram.com/elevate_your_stay__?igsh=MWh1cWFlZXEwcjRneA==">instagram</a>
-           
-        </div>
-    </div>
-    <h1 class="credit"> created by <span>DS Students</span> | all rights reserved!! </h1>
-</section>
+    </footer>
 
-    <!-- custome js file link -->
-    <script src="script.js"></script>
+    <!-- Smooth Motion Stack (progressive enhancement with graceful fallback) -->
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="luxury.js" defer></script>
+    <script src="clerk-auth.js" defer></script>
 </body>
 </html>

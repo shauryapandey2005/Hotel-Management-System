@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Available Rooms — Where2Stay</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="luxury.css">
+</head>
+<body class="inner-page">
+    <!-- Shared Navigation -->
+    <header class="site-header">
+        <a href="home.html" class="brand-mark" aria-label="Where2Stay Home">
+            <span class="brand-icon" aria-hidden="true">W</span>
+            <span class="brand-text">
+                <strong>Where<span class="brand-two">2</span>Stay</strong>
+                <span>Luxury Collection</span>
+            </span>
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+            <a href="home.html">Home</a>
+            <a href="search-results.html" class="active">Search Rooms</a>
+            <a href="package.html">Luxury hotels</a>
+            <a href="offer.html">Offer</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <button type="button" class="icon-btn fas fa-bars" id="menu-bar" aria-label="Toggle navigation"></button>
+        </div>
+    </header>
+
+    <!-- Sticky Search Bar -->
+    <section class="sr-sticky-bar" aria-label="Refine room search">
+        <form class="sr-search-form" id="srSearchForm">
+            <div class="sr-field">
+                <label for="srCheckIn">Check-in</label>
+                <input type="date" id="srCheckIn" name="checkIn" required>
+            </div>
+            <div class="sr-field">
+                <label for="srCheckOut">Check-out</label>
+                <input type="date" id="srCheckOut" name="checkOut" required>
+            </div>
+            <div class="sr-field">
+                <label for="srGuests">Guests</label>
+                <select id="srGuests" name="guests">
+                    <option value="1">1 Guest</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+                    <option value="8">8+ Guests</option>
+                </select>
+            </div>
+            <button type="submit" class="sr-search-btn">
+                <i class="fas fa-search" aria-hidden="true"></i>
+                <span>Search</span>
+            </button>
+        </form>
+    </section>
+
+    <main class="page-shell sr-page">
+        <!-- Results Header + Client-side Filter/Sort -->
+        <div class="sr-toolbar">
+            <div>
+                <span class="lux-eyebrow">Availability</span>
+                <h1 class="sr-title" id="srSummaryTitle">Available Rooms &amp; Suites</h1>
+                <p class="sr-meta" id="srSummaryMeta">Showing stays matching your search criteria.</p>
+            </div>
+
+            <div class="sr-controls">
+                <div class="sr-control-group">
+                    <label for="srCategory">Room Type</label>
+                    <select id="srCategory">
+                        <option value="all">All Types</option>
+                        <option value="Standard">Standard / Single</option>
+                        <option value="Deluxe">Deluxe</option>
+                        <option value="Suite">Suites</option>
+                        <option value="Villa">Villas</option>
+                    </select>
+                </div>
+                <div class="sr-control-group">
+                    <label for="srSort">Sort By</label>
+                    <select id="srSort">
+                        <option value="recommended">Recommended</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                        <option value="capacity-desc">Guest Capacity: High to Low</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results List -->
+        <section class="sr-results-list" id="srResultsList" aria-live="polite"></section>
+
+        <!-- Empty State -->
+        <section class="sr-empty" id="srEmptyState" hidden>
+            <i class="fas fa-bed sr-empty-icon" aria-hidden="true"></i>
+            <h2>No rooms available for these dates — try adjusting your search</h2>
+            <p>We couldn’t find a room matching your selected guest count, dates, or room filter. Try fewer guests, different dates, or reset all filters.</p>
+            <button type="button" class="btn-editorial" id="srResetBtn">Reset Search</button>
+        </section>
+    </main>
+
+    <!-- Quick View Details Modal -->
+    <div class="modal" id="srDetailModal" role="dialog" aria-modal="true" aria-labelledby="srModalTitle">
+        <div class="modal-content rd-modal-content">
+            <button type="button" class="close" id="srModalClose" aria-label="Close modal">&times;</button>
+            <div class="rd-gallery">
+                <div class="rd-main-wrap">
+                    <img id="srModalImg" src="images/08.jpg" alt="Room preview">
+                    <button type="button" class="rd-nav-btn rd-prev" id="srModalPrev" aria-label="Previous photo">&larr;</button>
+                    <button type="button" class="rd-nav-btn rd-next" id="srModalNext" aria-label="Next photo">&rarr;</button>
+                    <span class="rd-counter" id="srModalCounter">1 / 4</span>
+                </div>
+                <div class="rd-thumbs" id="srModalThumbs" aria-label="Room photo thumbnails"></div>
+            </div>
+            <div class="rd-body">
+                <div class="rd-header">
+                    <div>
+                        <p class="suite-meta" id="srModalHotel" style="margin-bottom:0.2rem;"></p>
+                        <h3 id="srModalTitle"></h3>
+                    </div>
+                    <p class="price" id="srModalPrice"></p>
+                </div>
+                <p class="rd-desc" id="srModalDesc"></p>
+                <div class="rd-specs" id="srModalSpecs"></div>
+                <h4 class="rd-section-title">Included Amenities</h4>
+                <ul class="rd-amenities" id="srModalAmenities"></ul>
+                <div class="rd-footer">
+                    <span class="rd-policy" id="srModalPolicy">Free cancellation up to 48 hours before check-in.</span>
+                    <button type="button" class="btn-editorial" id="srModalSelectBtn">Select Room</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <p class="footer-credit">Created by <span>DS Students</span> &middot; &copy; 2024 Where<span class="brand-two">2</span>Stay Luxury Collection</p>
+    </footer>
+
+    <script src="search-results.js" defer></script>
+    <script src="clerk-auth.js" defer></script>
+</body>
+</html>

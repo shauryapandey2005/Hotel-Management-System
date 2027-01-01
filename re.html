@@ -4,150 +4,78 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>summary</title>
-    <style>
-/* Reset & Styling */
-body {
-    margin: 0;
-    font-family: 'Arial', sans-serif;
-    background-color: #f7f7f7;
-    color: #333;
-  }
-  
-  .container {
-    max-width: 800px;
-    margin: auto;
-    padding: 20px;
-    background-color: #fff;
-    border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-  }
-  
-  header {
-    text-align: center;
-    margin-bottom: 20px;
-  }
-  
-  header h1 {
-    color: green;
-  }
-  
-  header p {
-    font-size: 18px;
-    color: #7f8c8d;
-  }
-  
-  section {
-    margin-bottom: 20px;
-  }
-  
-  .reservation-summary {
-    border: 1px solid #ddd;
-    padding: 15px;
-    border-radius: 5px;
-  }
-  
-  .reservation-summary h2 {
-    color: black;
-  }
-  
-  .reservation-details {
-    margin: 10px 0;
-  }
-  
-  .message {
-    font-style: italic;
-    margin-top: 15px;
-  }
-  
-  .review-section h2 {
-    color: black;
-  }
-  
-  textarea {
-    width: 100%;
-    height: 80px;
-    border-radius: 5px;
-    border: 1px solid #ccc;
-    padding: 10px;
-    font-size: 16px;
-    margin-bottom: 10px;
-  }
-  
-  button {
-    background-color: green;
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    font-size: 16px;
-    border-radius: 5px;
-    cursor: pointer;
-  }
-  
-  button:hover {
-    background-color: rgb(67, 159, 67);
-  }
-  
-  #reviewsContainer {
-    margin-top: 20px;
-  }
-  
-  #reviewsList {
-    list-style: none;
-    padding: 0;
-  }
-  
-  #reviewsList li {
-    background-color: #f1f1f1;
-    margin-bottom: 10px;
-    padding: 10px;
-    border-radius: 5px;
-  }
-      
-    </style>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="luxury.css">
 </head>
-<body>
-    <div class="container">
-        <header>
-          <h1>Thankyou!</h1>
-          <p>Your comfort is our priority!</p>
-        </header>
-    
-        <section class="reservation-summary">
-          <h2>Reservation Summary</h2>
-          <div class="reservation-details">
-            <p><strong>Reservation ID:</strong> <span id="reservationId">#bn19765</span></p>
-          <p><b>Thank you for choosing our Hotel. We look forward to hosting you!</b></p>
-        </section>
-    
-        <section class="review-section">
-          <h2>Your Feedback Matters</h2>
-          <textarea id="review" placeholder="Leave your review here..."></textarea>
-          <button id="submitReview">Submit Review</button>
-          </div>
-        </section>
-      </div>
-<script>
-// Dynamic Reservation ID Example
-document.getElementById("reservationId").textContent = "#" + Math.floor(Math.random() * 100000);
+<body class="inner-page" data-clerk-protected="true">
+    <script>document.documentElement.style.visibility='hidden';</script>
+    <header class="site-header">
+        <a href="home.html" class="brand-mark">
+            <span class="brand-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg>
+            </span>
+            <span class="brand-text"><strong>Where<span class="brand-two">2</span>Stay</strong><span>Luxury Stays</span></span>
+        </a>
+        <nav class="site-nav">
+            <a href="home.html">Home</a>
+            <a href="package.html">Luxury hotels</a>
+            <a href="offer.html">Offer</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="cancellation.html">Cancellation</a>
+        </nav>
+        <div class="header-actions">
+            <button type="button" class="icon-btn fas fa-bars" id="menu-bar" aria-label="Toggle navigation"></button>
+        </div>
+    </header>
 
-// Submit Review Button
-document.getElementById("submitReview").addEventListener("click", function () {
-  const reviewInput = document.getElementById("review");
-  const reviewText = reviewInput.value.trim();
-  
-  if (reviewText !== "NULL") {
-    const reviewList = document.getElementById("reviewsList");
-    const newReview = document.createElement("li");
-    newReview.textContent = reviewText;
-    reviewList.appendChild(newReview);
+    <main class="auth-page">
+        <div class="summary-container">
+            <div style="text-align:center;margin-bottom:1.5rem;">
+                <h1 style="margin-bottom:0.4rem;">Thankyou!</h1>
+                <p style="color:var(--text-secondary);">Your comfort is our priority!</p>
+            </div>
 
-    reviewInput.value = "text"; // Clear textarea
-    alert("Thank you for your feedback!");
-  } else {
-    alert("Please enter a review before submitting.");
-  }
-});
-    
-</script>    
+            <section class="reservation-summary" style="margin-bottom:1.5rem;">
+                <h2 style="font-size:1.2rem;margin-bottom:0.75rem;">Reservation Summary</h2>
+                <div class="reservation-details">
+                    <p><strong>Reservation ID:</strong> <span id="reservationId">#bn19765</span></p>
+                    <p><b>Thank you for choosing our Hotel. We look forward to hosting you!</b></p>
+                </div>
+            </section>
+
+            <section class="review-section">
+                <h2 style="font-size:1.2rem;margin-bottom:0.75rem;">Your Feedback Matters</h2>
+                <textarea id="review" placeholder="Leave your review here..."></textarea>
+                <button type="button" class="btn" id="submitReview" style="width:100%;margin-top:0.75rem;">Submit Review</button>
+                <p id="reviewStatus" style="text-align:center;margin-top:0.75rem;font-size:0.88rem;color:var(--success);"></p>
+                <ul id="reviewsList"></ul>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="clerk-auth.js"></script>
+    <script>
+        document.getElementById("reservationId").textContent = "#" + Math.floor(Math.random() * 100000);
+        document.getElementById("submitReview").addEventListener("click", function () {
+            const reviewInput = document.getElementById("review");
+            const reviewText = reviewInput.value.trim();
+            const status = document.getElementById("reviewStatus");
+
+            if (reviewText !== "") {
+                const reviewList = document.getElementById("reviewsList");
+                const newReview = document.createElement("li");
+                newReview.textContent = reviewText;
+                reviewList.appendChild(newReview);
+                reviewInput.value = "";
+                status.style.color = "var(--success)";
+                status.textContent = "Thank you for your feedback!";
+            } else {
+                status.style.color = "var(--danger)";
+                status.textContent = "Please enter a review before submitting.";
+            }
+        });
+    </script>
 </body>
 </html>

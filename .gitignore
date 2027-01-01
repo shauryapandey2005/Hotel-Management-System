@@ -1,0 +1,11 @@
+# Environment files (never commit real secrets)
+.env
+.env.local
+.env.*.local
+
+# Optional local Clerk browser config
+clerk-config.js
+
+# Dependencies & OS files
+node_modules/
+.DS_Store

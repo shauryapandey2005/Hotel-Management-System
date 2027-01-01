@@ -4,41 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>packages</title>
-    <link rel="stylesheet" href="package.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="luxury.css">
 </head>
-<body>
-    <!--header section-->
-    <nav class="navbar">
-        <div class="navbar-brand">Booking.com</div>
-        <div  action="pakages.html" class="search-container">
-            <input type="text" id="search-bar" placeholder="Search..." oninput="showSuggestions(this.value)">
-            <button id="search-button">
-                🔍
-            </button>
-            <div class="suggestions" id="suggestions-list"></div>
+<body class="inner-page">
+    <header class="site-header">
+        <a href="home.html" class="brand-mark">
+            <span class="brand-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg>
+            </span>
+            <span class="brand-text"><strong>Where<span class="brand-two">2</span>Stay</strong><span>Luxury Stays</span></span>
+        </a>
+        <nav class="site-nav">
+            <a href="home.html">Home</a>
+            <a href="package.html" class="active">Luxury hotels</a>
+            <a href="offer.html">Offer</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="cancellation.html">Cancellation</a>
+        </nav>
+        <div class="header-actions">
+            <button type="button" class="icon-btn fas fa-bars" id="menu-bar" aria-label="Toggle navigation"></button>
         </div>
-    </nav>
-<br><br><br><br><br>
-<!-- header section ends -->
+    </header>
+
+<main class="page-shell">
+    <div class="search-wrap">
+        <input type="text" id="search-bar" placeholder="Search luxury hotels..." oninput="showSuggestions(this.value)">
+        <button type="button" id="search-button" class="btn" aria-label="Search">
+            <i class="fas fa-search"></i>
+        </button>
+        <div class="suggestions" id="suggestions-list"></div>
+    </div>
 
 <!-- packages section starts -->
 
 <section class="packages" id="packages">
-    <h1 class="heading">
-        <span>L</span>
-        <span>U</span>
-        <span>X</span>
-        <span>U</span>
-        <span>R</span>
-        <span>I</span>
-        <span>E</span>
-        <span>S</span>
-
-    </h1>
-    <br>  <br>  <br>  <br>  <br>  <br>
+    <div class="section-heading">
+        <span class="eyebrow">Iconic Properties</span>
+        <h1>LUXURIES</h1>
+    </div>
     <div class="box-container">
     <div class="box">
-        <img decoding="async" src="amarvilas.jpeg" alt="hotel">
+        <img decoding="async" src="images/amarvilas.jpeg" alt="hotel">
         <div class="content">
             <h3><i class="fas fa-map-marker-alt"></i> The Oberoi Amarvilas </h3>
             <p><i class="fas fa-map-marker-alt"></i>  Agra, Uttar Pradesh </p>
@@ -56,7 +64,7 @@
         </div>
     </div>
     <div class="box">
-        <img decoding="async" src="Umaid-Bhawan.jpg" alt="">
+        <img decoding="async" src="images/Umaid-Bhawan.jpg" alt="">
         <div class="content">
             <h3> Umaid Bhawan Palace</h3>
             <p> <i class="fas fa-map-marker-alt"></i> Jodhpur, Rajesthan</p>
@@ -74,7 +82,7 @@
         </div>
     </div>
         <div class="box">
-            <img decoding="async" src="TMP.jpg" alt="">
+            <img decoding="async" src="images/TMP.jpg" alt="">
             <div class="content">
                 <h3> Taj Mahal Palace </h3>
             <p> <i class="fas fa-map-marker-alt"></i> Apollo Bunder, Colaba, Mumbai, Maharashtra </p>
@@ -87,11 +95,11 @@
                 </div>
                 <div class="price"> ₹25,000 - ₹1,50,000/night</div>
                 <p> Iconic hotel with rich history, breathtaking views of the Arabian Sea.</p>
-                <a href="book.html" class="btn">Check Rooms Availability</a>
+                <a href="room.html" class="btn">Check Rooms Availability</a>
             </div>
         </div>
         <div class="box">
-            <img decoding="async" src="oberoi-udaivilas.jpg" alt="hotel">
+            <img decoding="async" src="images/oberoi-udaivilas.jpg" alt="hotel">
             <div class="content">
                 <h3> The Oberoi udaivilas </h3>
                 <p> <i class="fas fa-map-marker-alt"></i>Haridasji Ki Nagri, Udaipur, Rajesthan</p>
@@ -111,7 +119,7 @@
         </div>
 
         <div class="box">
-            <img decoding="async" src="lake-palace.jpg" alt="">
+            <img decoding="async" src="images/lake-palace.jpg" alt="">
             <div class="content">
                 <h3> The Leela Palace</h3>
                 <p> <i class="fas fa-map-marker-alt"></i> diplomatic Enclave, New Delhi</p>
@@ -130,7 +138,7 @@
         </div>
 
         <div class="box">
-            <img decoding="async" src="oberoi-delhi.jpeg" alt="">
+            <img decoding="async" src="images/oberoi-delhi.jpeg" alt="">
             <div class="content">
                 <h3> The Oberoi </h3>
                 <p><i class="fas fa-map-marker-alt"></i> Dr. Zakir Hussain Marg, New Delhi </p>
@@ -149,7 +157,7 @@
         </div>
 
         <div class="box">
-            <img decoding="async" src="lake-pichhola.jpg" alt="">
+            <img decoding="async" src="images/lake-pichhola.jpg" alt="">
             <div class="content">
                 <h3> The Lake Palace </h3>
                 <p> <i class="fas fa-map-marker-alt"></i> Pichola, Udaipur, Rajesthan </p>
@@ -168,7 +176,7 @@
         </div>
 
         <div class="box">
-            <img decoding="async" src="leela-bengaluru.jpeg" alt="">
+            <img decoding="async" src="images/leela-bengaluru.jpeg" alt="">
             <div class="content">
                 <h3> The Leela Palace </h3>
                 <p> <i class="fas fa-map-marker-alt"></i> 23, Airport Road, Bengaluru</p>
@@ -187,7 +195,7 @@
         </div>
 
         <div class="box">
-            <img decoding="async" src="Itc.jpeg" alt="">
+            <img decoding="async" src="images/Itc.jpeg" alt="">
             <div class="content">
                 <h3>ITC Grand Central  </h3>
                 <p><i class="fas fa-map-marker-alt"></i> 287, Dr.Babasaheb Ambedkar Road, Mumbai, Maharashtra</p>
@@ -206,7 +214,7 @@
         </div>
 
         <div class="box">
-            <img decoding="async" src="JW.jpeg" alt="">
+            <img decoding="async" src="images/JW.jpeg" alt="">
             <div class="content">
                 <h3> Jw Marriott Hotel </h3>
                 <p> <i class="fas fa-map-marker-alt"></i> Asset Area 4, Hospitality District, New Delhi</p>
@@ -225,7 +233,7 @@
         </div>
 
         <div class="box">
-            <img decoding="async" src="park-hytt.jpeg" alt="">
+            <img decoding="async" src="images/park-hytt.jpeg" alt="">
             <div class="content">
                 <h3> The Park Hyatt </h3>
                 <p> <i class="fas fa-map-marker-alt"></i> Road No.2, Banjara Hills, Hyderabad, Telangana</p>
@@ -244,7 +252,7 @@
         </div>
 
         <div class="box">
-            <img decoding="async" src="trident-nariman.jpeg" alt="">
+            <img decoding="async" src="images/trident-nariman.jpeg" alt="">
             <div class="content">
                 <h3> Trident, Nariman Point</h3>
                 <p><i class="fas fa-map-marker-alt"></i> location~ Nariman Point, Mumbai, Maharashtra</p>
@@ -285,7 +293,7 @@
 
 <div class="box-container">
     <div class="box">
-        <img decoding="async" src="a.jpeg" alt="">
+        <img decoding="async" src="images/a.jpeg" alt="">
         <div class="content">
             <h3>ROOM TYPE </h3>
             <p>luxurious experience</p>
@@ -293,7 +301,7 @@
         </div>
     </div>
     <div class="box">
-        <img decoding="async" src="b.jpeg" alt="">
+        <img decoding="async" src="images/b.jpeg" alt="">
         <div class="content">
             <h3>ROOM TYPE </h3>
             <p>luxurious experience</p>
@@ -301,7 +309,7 @@
         </div>
     </div>
     <div class="box">
-            <img decoding="async" src="th.jpeg" alt="">
+            <img decoding="async" src="images/th.jpeg" alt="">
             <div class="content">
                 <h3>ROOM TYPE </h3>
                 <p>luxurious experience</p>
@@ -309,7 +317,7 @@
         </div>
     </div>
     <div class="box">
-        <img decoding="async" src="c.jpeg" alt="">
+        <img decoding="async" src="images/c.jpeg" alt="">
         <div class="content">
             <h3>ROOM TYPE </h3>
             <p>luxurious experience</p>
@@ -317,7 +325,7 @@
         </div>
     </div>
     <div class="box">
-        <img decoding="async" src="d.jpeg" alt="">
+        <img decoding="async" src="images/d.jpeg" alt="">
         <div class="content">
             <h3>ROOM TYPE </h3>
             <p>luxurious experience</p>
@@ -325,7 +333,7 @@
         </div>
     </div>
     <div class="box">
-        <img decoding="async" src="e.jpeg" alt="">
+        <img decoding="async" src="images/e.jpeg" alt="">
         <div class="content">
             <h3>ROOM TYPE </h3>
             <p>luxurious experience</p>
@@ -333,7 +341,7 @@
         </div>
     </div>
     <div class="box">
-        <img decoding="async" src="f.jpeg" alt="">
+        <img decoding="async" src="images/f.jpeg" alt="">
         <div class="content">
             <h3>ROOM TYPE </h3>
             <p>luxurious experience</p>
@@ -341,7 +349,7 @@
         </div>
     </div>
     <div class="box">
-        <img decoding="async" src="g.jpeg" alt="">
+        <img decoding="async" src="images/g.jpeg" alt="">
         <div class="content">
             <h3>ROOM TYPE </h3>
             <p>luxurious experience</p>
@@ -356,11 +364,12 @@
 <!-- gallery section ends -->
 
  <!-- custome js file link -->
+ <script src="script.js"></script>
+    <script src="clerk-auth.js"></script>
  <script src="package.js"></script>
-</body>
-<footer>
-    Made with &hearts; by DS Students
-</br>
-    <p>&copy; 2024 Luxury Hotels. All Rights Reserved.</p>
+</main>
+<footer class="site-footer">
+    <p class="footer-credit">Made with &hearts; by <span>DS Students</span> &middot; &copy; 2024 Luxury Hotels. All Rights Reserved.</p>
 </footer>
+</body>
 </html>
