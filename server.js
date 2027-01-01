@@ -1,34 +1,30 @@
+const path = require('path');
 const express = require('express');
 const nodemailer = require('nodemailer');
-const path = require('path');
+const bodyParser = require('body-parser');
 
 const app = express();
-const port = process.env.PORT || 3000;
-app.use(express.json());
+app.use(bodyParser.json());
 app.use(express.static(__dirname));
 
-// Configure Gmail only when credentials are supplied outside source control.
-const mailUser = process.env.HOTEL_EMAIL_USER;
-const mailPass = process.env.HOTEL_EMAIL_PASS;
-const transporter = mailUser && mailPass
-    ? nodemailer.createTransport({ service: 'Gmail', auth: { user: mailUser, pass: mailPass } })
-    : null;
+app.get('/', (req, res) => {
+    res.sendFile(path.join(__dirname, 'home.html'));
+});
+
+// Configure Nodemailer
+const transporter = nodemailer.createTransport({
+    service: 'Gmail',
+    auth: {
+        user: 'your-email@gmail.com',
+        pass: 'your-email-password',
+    },
+});
 
 app.post('/send-email', (req, res) => {
-    const { firstName, lastName, email, phone, checkIn, checkOut, roomType, guests } = req.body;
-    if (![firstName, lastName, email, phone, checkIn, checkOut, roomType].every(Boolean)) {
-        return res.status(400).json({ success: false, message: 'Please complete every booking field.' });
-    }
-
-    if (!transporter) {
-        return res.status(503).json({
-            success: false,
-            message: 'Email confirmations are not configured yet. Your booking details can still be reviewed on this device.'
-        });
-    }
+    const { firstName, lastName, email, phone, checkIn, checkOut, roomType } = req.body;
 
     const mailOptions = {
-        from: mailUser,
+        from: 'your-email@gmail.com',
         to: email,
         subject: 'Hotel Registration Confirmation',
         text: `Hello ${firstName} ${lastName},
@@ -39,7 +35,6 @@ Thank you for registering. Here are your details:
 - Check-in: ${checkIn}
 - Check-out: ${checkOut}
 - Room Type: ${roomType}
-- Guests: ${guests || 'Not specified'}
 
 Looking forward to hosting you!
 
@@ -58,6 +53,10 @@ Hotel Team`,
     });
 });
 
-app.listen(port, () => {
-    console.log(`Hotel Management System is running at http://localhost:${port}`);
-});
+if (require.main === module) {
+    app.listen(3000, () => {
+        console.log('Server is running on port 3000');
+    });
+}
+
+module.exports = app;
